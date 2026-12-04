@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fiche Archive // HMSA-2046!</title>
+  <link rel="stylesheet" href="/css/style.css?v=2026g" />
+  <link rel="stylesheet" href="/css/decay.css?v=2026g" />
+</head>
+<body>
+  <div class="y-topbar">
+    <div class="y-topbar-links">
+      <strong>HMSA-2046!</strong> |
+      <a href="/museum.html">&larr; Retour au Portail du Musée</a>
+    </div>
+    <div class="y-topbar-links">
+      <button id="accessible-toggle" class="y-topbar-btn" type="button">♿ Mode Accessible</button>
+      <div class="y-meter-wrap" title="L'instabilité progresse au fil de la visite guidée">
+        <span>Instabilité : <strong id="corruption-value">0%</strong></span>
+        <div class="y-meter-track"><div id="corruption-fill" class="y-meter-fill"></div></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="y-container">
+
+    <section id="guided-tour-bar" class="y-tour-box hidden" aria-live="polite">
+      <div class="y-tour-header">
+        <span id="tour-bar-label">🧭 Visite Guidée — Étape 1 / 5</span>
+        <a href="/museum.html" class="y-topbar-btn" style="text-decoration:none;">Quitter la visite</a>
+      </div>
+      <div id="tour-bar-hint" style="font-size:11px;color:#333;margin-bottom:6px;"></div>
+      <div class="y-tour-actions">
+        <a id="tour-bar-prev" class="y-topbar-btn" style="text-decoration:none;" href="#">← Précédent</a>
+        <a id="tour-bar-next" class="y-btn-primary" style="text-decoration:none;" href="#">Étape suivante →</a>
+      </div>
+    </section>
+    <nav class="y-breadcrumb">
+      <a href="/museum.html">HMSA-2046!</a> &raquo;
+      <span id="memory-wing-crumb">Salle</span> &raquo;
+      <strong id="memory-id-crumb">Engram</strong>
+    </nav>
+
+    <main id="memory-detail">
+      <article id="memory-article" class="y-article-box">
+        <div id="memory-badges" style="margin-bottom:6px;"></div>
+        <h1 id="memory-headline">Chargement du souvenir...</h1>
+        <p id="memory-meta" class="y-exhibit-meta"></p>
+        <div id="memory-visual"></div>
+        <div id="memory-body" style="font-size:13px;line-height:1.6;"></div>
+        <div id="memory-gallery" class="y-gallery"></div>
+        <pre id="memory-ascii" class="y-ascii-box"></pre>
+        <div id="memory-takeaway" class="y-takeaway"></div>
+        <p style="margin-top:10px;font-size:11px;color:#555;">
+          Sauvegarde terminal : <code id="memory-curl-cmd"></code>
+        </p>
+
+        <div class="y-prev-next">
+          <a id="prev-memory-link" href="/museum.html">&larr; Retour</a>
+          <a id="next-memory-link" href="/museum.html">Suivant &rarr;</a>
+        </div>
+      </article>
+
+      <section id="twin-hud" class="y-sidebox">
+        <div class="y-sidebox-head">📊 Télémétrie Digital Twin (2046)</div>
+        <div class="y-sidebox-body">
+          <div id="twin-controls"></div>
+          <canvas id="twin-chart" height="90"></canvas>
+        </div>
+      </section>
+
+      <section id="p2p-notes" class="y-sidebox">
+        <div class="y-sidebox-head">📝 Livre d'Or & Notes de Marge (P2P)</div>
+        <div class="y-sidebox-body">
+          <div id="notes-list"></div>
+          <form id="note-form" style="display:flex;gap:6px;margin-top:6px;">
+            <input id="note-input" type="text" placeholder="Laissez une note pour les futurs visiteurs..." style="flex:1;padding:4px;" />
+            <button type="submit" class="y-btn-primary">Publier</button>
+          </form>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <aside id="curator-widget" aria-label="Assistant IA M.E.M.O.-46"></aside>
+
+  <script type="module" src="/js/decay.js?v=2026j"></script>
+  <script type="module" src="/js/app.js?v=2026j"></script>
+  <script type="module" src="/js/twin.js?v=2026k"></script>
+  <script type="module" src="/js/curator.js?v=2026e"></script>
+  <script type="module" src="/js/p2p.js?v=2026e"></script>
+</body>
+</html>

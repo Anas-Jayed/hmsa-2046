@@ -1,0 +1,71 @@
+#crt-boot {
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+    background: #070b08;
+    color: #33ff66;
+    font-family: "Courier New", Courier, monospace;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem;
+    overflow: hidden;
+    transition: opacity 0.4s ease;
+  }
+
+  .crt-scanlines {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    background:
+      linear-gradient(rgba(18, 16, 16, 0) 50%, rgba(0, 0, 0, 0.35) 50%),
+      radial-gradient(circle, rgba(0,0,0,0) 60%, rgba(0,0,0,0.75) 100%);
+    background-size: 100% 4px, 100% 100%;
+  }
+
+  .crt-terminal {
+    width: 100%;
+    max-width: 720px;
+    text-shadow: 0 0 6px rgba(51, 255, 102, 0.65);
+    font-size: 0.95rem;
+    line-height: 1.5;
+  }
+
+  #crt-boot .ascii-banner {
+    background: transparent;
+    box-shadow: none;
+    padding: 0;
+    color: inherit;
+    font-size: clamp(0.45rem, 1.5vw, 0.85rem);
+    line-height: 1.15;
+    margin-bottom: 1.25rem;
+  }
+
+  #boot-log p {
+    margin: 0.25rem 0;
+  }
+
+  #boot-bar-wrap {
+    margin-top: 1rem;
+    font-weight: bold;
+  }
+
+  .hidden {
+    display: none;
+  }
+
+  #skip-boot {
+    margin-top: 1.75rem;
+    background: transparent;
+    border: 1px solid currentColor;
+    color: inherit;
+    font-family: inherit;
+    padding: 0.35rem 0.75rem;
+    cursor: pointer;
+    opacity: 0.75;
+  }
+
+  #skip-boot:hover {
+    opacity: 1;
+    background: rgba(51, 255, 102, 0.15);
+  }

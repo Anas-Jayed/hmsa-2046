@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>curl-moi ça — HMSA-2046!</title>
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+  <div class="y-topbar">
+    <div class="y-topbar-links">
+      <strong>curl-moi ça</strong> |
+      <a href="/">&larr; Retour au Bureau HMSA-2046</a> |
+      <a href="/museum.html">Portail Musée</a>
+    </div>
+  </div>
+
+  <div class="y-container">
+    <header class="y-masthead">
+      <h1 class="y-logo">HMSA-2046<span class="bang">!</span></h1>
+      <p class="y-tagline"><strong>Version Terminal 80 colonnes (ANSI / ASCII)</strong> — Accessible directement via <code>curl</code></p>
+    </header>
+
+    <section class="y-article-box" style="margin-top:14px;">
+      <div class="y-section-title" style="flex-wrap:wrap;gap:6px;">
+        <span>💻 Commandes Terminal</span>
+        <div style="display:flex;gap:4px;align-items:center;">
+          <button id="os-bash" type="button" class="y-pill">🐧 Bash / Linux / macOS</button>
+          <button id="os-win" type="button" class="y-pill">🪟 Windows PowerShell</button>
+          <button id="copy-cmds" type="button" class="y-topbar-btn">📋 Copier</button>
+        </div>
+      </div>
+      <pre id="curl-cmds" class="y-ascii-box"></pre>
+      <p id="os-hint" style="font-size:11px;color:#555;margin-bottom:0;"></p>
+    </section>
+
+    <section class="y-article-box">
+      <h2 class="y-section-title">🎨 Aperçu des Illustrations ASCII (80 colonnes)</h2>
+      <div id="ascii-preview">Chargement...</div>
+    </section>
+  </div>
+
+  <script type="module">
+    const isStaticSite = window.location.hostname === "jayed.tech" || window.location.hostname.endsWith(".github.io");
+    const targetOrigin = isStaticSite ? "https://hmsa-2046.onrender.com" : window.location.origin;
+
+    const btnBash = document.getElementById("os-bash");
+    const btnWin = document.getElementById("os-win");
+    const preEl = document.getElementById("curl-cmds");
+    const hintEl = document.getElementById("os-hint");
+    const copyBtn = document.getElementById("copy-cmds");
+
+    let currentOs = /Win/i.test(navigator.userAgent || navigator.platform || "") ? "win" : "bash";
+
+    function renderCommands(os) {
+      currentOs = os;
+      btnBash.classList.toggle("active", os === "bash");
+      btnWin.classList.toggle("active", os === "win");
+
+      const bin = os === "win" ? "curl.exe" : "curl";
+      const prompt = os === "win" ? "PS> " : "$ ";
+
+      preEl.textContent = [
+        `# Accueil & catalogue 80 colonnes :`,
+        `${prompt}${bin} -sL --max-time 10 ${targetOrigin}`,
+        ``,
+        `# Fiche Exoplanète K2-18b (fusée + planète ASCII) :`,
+        `${prompt}${bin} -sL ${targetOrigin}/memory/2041-pionniers-k2-18b`,
+        ``,
+        `# Visite guidée terminal (étapes 1 à 5) :`,
+        `${prompt}${bin} -sL ${targetOrigin}/tour/1`,
+        ``,
+        `# Recherche & filtre par salle :`,
+        `${prompt}${bin} -sL "${targetOrigin}/?q=reves"`,
+        ``,
+        `# Parler à M.E.M.O.-46 directement en terminal :`,
+        `${prompt}${bin} -sL -X POST ${targetOrigin}/ask -d "Parle-moi de K2-18b"`
+      ].join("\n");
+
+      hintEl.textContent =
+        os === "win"
+          ? "Mode Windows PowerShell détecté : utilise curl.exe (car curl est un alias PowerShell)."
+          : "Mode Bash / Linux / macOS : utilise curl natif avec rendu couleurs ANSI 80 colonnes.";
+    }
+
+    btnBash.onclick = () => renderCommands("bash");
+    btnWin.onclick = () => renderCommands("win");
+
+    copyBtn.onclick = async () => {
+      const bin = currentOs === "win" ? "curl.exe" : "curl";
+      try {
+        await navigator.clipboard.writeText(`${bin} -sL --max-time 10 ${targetOrigin}`);
+        copyBtn.textContent = "✓ Copié !";
+        setTimeout(() => { copyBtn.textContent = "📋 Copier"; }, 1400);
+      } catch {}
+    };
+
+    renderCommands(currentOs);
+
+    const res = await fetch("/data/archive.json");
+    const data = await res.json();
+    document.getElementById("ascii-preview").innerHTML = data.memories
+      .slice(0, 5)
+      .map(
+        (m) => `
+        <h3 style="font-size:13px;margin:10px 0 4px;color:#003399;">${m.year} — ${m.headline}</h3>
+        <pre class="y-ascii-box">${(m.asciiArt || []).join("\n")}</pre>`
+      )
+      .join("");
+  </script>
+</body>
+</html>

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Casse-site — HMSA-2046!</title>
+  <link rel="stylesheet" href="/css/style.css" />
+  <link rel="stylesheet" href="/css/decay.css" />
+</head>
+<body>
+  <div class="y-topbar">
+    <div class="y-topbar-links">
+      <strong>Casse-site</strong> |
+      <a href="/">&larr; Retour au Bureau HMSA-2046</a> |
+      <a href="/museum.html">Portail Musée</a>
+    </div>
+    <div class="y-topbar-links">
+      <button id="accessible-toggle" class="y-topbar-btn" type="button">♿ Mode Accessible</button>
+      <div class="y-meter-wrap">
+        <span>Instabilité : <strong id="corruption-value">0%</strong></span>
+        <div class="y-meter-track"><div id="corruption-fill" class="y-meter-fill"></div></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="y-container">
+    <header class="y-masthead">
+      <h1 class="y-logo">HMSA-2046<span class="bang">!</span></h1>
+      <p class="y-tagline"><strong>Démonstration Défi Casse-site</strong> — Dégradation synaptique progressive & Mini-jeu de sauvegarde mémoire</p>
+    </header>
+
+    <section class="y-article-box" style="margin-top:14px;">
+      <h2 class="y-section-title">⚡ Tester les niveaux de dégradation</h2>
+      <p>Dans l'expérience principale, l'instabilité augmente automatiquement au fil de la Visite Guidée (20% → 50% → 80% → 100%). Utilisez les boutons ci-dessous pour tester directement chaque palier :</p>
+      <div style="display:flex;flex-wrap:wrap;gap:8px;margin:10px 0;">
+        <button id="lvl-20" class="y-topbar-btn" type="button">20% — Normal</button>
+        <button id="lvl-50" class="y-topbar-btn" type="button">50% — Premiers Glitches</button>
+        <button id="lvl-80" class="y-topbar-btn" type="button">80% — Instabilité + Boutons Fuyants</button>
+        <button id="lvl-100" class="y-btn-primary" type="button">100% — Effondrement + Mini-Jeu</button>
+        <a href="/memory.html?id=2036-maitrise-reves&tour=1" class="y-btn-tour" style="text-decoration:none;color:#ffffff;">🧭 Lancer la Visite Guidée complète</a>
+      </div>
+    </section>
+
+    <section id="results-list"></section>
+  </div>
+
+  <script type="module">
+    import { setCorruption, openMemoryRescueGame } from "/js/decay.js";
+    document.getElementById("lvl-20").onclick = () => setCorruption(20, { allowMiniGame: false });
+    document.getElementById("lvl-50").onclick = () => setCorruption(50, { allowMiniGame: false });
+    document.getElementById("lvl-80").onclick = () => setCorruption(80, { allowMiniGame: false });
+    document.getElementById("lvl-100").onclick = () => {
+      setCorruption(100, { allowMiniGame: false });
+      openMemoryRescueGame();
+    };
+  </script>
+  <script type="module" src="/js/app.js"></script>
+</body>
+</html>

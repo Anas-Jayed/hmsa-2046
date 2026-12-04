@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HMSA-2046! — Musée des Réussites de l'Humanité</title>
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="stylesheet" href="/css/style.css" />
+  <link rel="stylesheet" href="/css/decay.css" />
+</head>
+<body>
+
+  <div class="y-topbar">
+    <div class="y-topbar-links">
+      <strong>Portail HMSA-2046!</strong> |
+      <a href="/museum.html">Accueil</a> |
+      <a href="#results-section">Catalogue (2006–2046)</a> |
+      <a href="/credits.html">Crédits</a> |
+      <span id="p2p-ticker">P2P Archive : Connexion...</span>
+    </div>
+    <div class="y-topbar-links">
+      <button id="accessible-toggle" class="y-topbar-btn" type="button">♿ Mode Accessible</button>
+      <div class="y-meter-wrap" title="L'instabilité progresse automatiquement au fil de votre exploration">
+        <span>Instabilité : <strong id="corruption-value">0%</strong></span>
+        <div class="y-meter-track"><div id="corruption-fill" class="y-meter-fill"></div></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="y-container">
+
+    <header class="y-masthead">
+      <h1 class="y-logo">HMSA-2046<span class="bang">!</span></h1>
+      <p class="y-tagline">
+        <strong>Musée des Réussites de l'Humanité (2006–2046)</strong> —
+        Archives récupérées lors de votre voyage temporel · Nuit de l'Info 2026 (20e édition)
+      </p>
+      <div class="y-decay-banner">
+        <span>⏳ <strong>Attention :</strong> Vos souvenirs du futur s'effacent au fil de votre exploration. Les archives au-delà des 5 premières sont déjà <strong>en danger</strong>.</span>
+      </div>
+    </header>
+
+    <section class="y-search-box" aria-label="Recherche dans le musée">
+      <div class="y-search-row">
+        <input id="search-input" type="search" placeholder="Ex: rêves, K2-18b, télé-robotique, pacte IA, 2036..." />
+        <button id="search-btn" class="y-btn-primary" type="button">Rechercher</button>
+        <button id="guided-tour-btn" class="y-btn-tour" type="button">🧭 Visite Guidée (5 étapes)</button>
+      </div>
+      <div class="y-filter-row" id="wing-pills" style="margin-top:6px;"></div>
+    </section>
+
+    <section id="guided-tour-box" class="y-tour-box hidden" aria-live="polite">
+      <div class="y-tour-header">
+        <span id="tour-step-label">🧭 Visite Guidée — Étape 1 / 5</span>
+        <button id="tour-close" class="y-topbar-btn" type="button">Fermer la visite</button>
+      </div>
+      <div id="tour-content"></div>
+      <div class="y-tour-actions">
+        <button id="tour-prev" class="y-topbar-btn" type="button">← Précédent</button>
+        <button id="tour-next" class="y-btn-primary" type="button">Suivant →</button>
+        <a id="tour-open-link" class="y-topbar-btn" href="#">Ouvrir cette fiche complète →</a>
+      </div>
+    </section>
+
+    <div class="y-grid">
+      <main>
+
+        <section id="results-section">
+          <h2 class="y-section-title">
+            <span id="results-heading">📚 Archives & Avancées Récupérées (2006–2046)</span>
+            <small><span id="results-count"></span> · <a href="#" id="reset-filters-link">Réinitialiser</a></small>
+          </h2>
+          <div id="results-list">Chargement des archives de 2046...</div>
+        </section>
+      </main>
+
+      <aside>
+        <div class="y-sidebox" id="p2p-coop-box">
+          <div class="y-sidebox-head">⚡ Batterie Collective P2P (30 min)</div>
+          <div class="y-sidebox-body">
+            <p style="margin:0 0 6px;">
+              <strong>Débranchez le serveur !</strong> 1 impulsion par visiteur toutes les 30 min pour charger l'archive ensemble :
+            </p>
+            <div style="display:flex;justify-content:space-between;font-size:11px;margin-bottom:3px;">
+              <span>Charge P2P : <strong id="p2p-energy-val">0%</strong></span>
+              <span>Reset : <strong id="p2p-reset-timer">30:00</strong></span>
+            </div>
+            <div class="y-meter-track" style="width:100%;height:14px;margin-bottom:6px;">
+              <div id="p2p-energy-fill" class="y-meter-fill" style="width:0%;background:#0066cc;"></div>
+            </div>
+            <button id="p2p-pulse-btn" type="button" class="y-btn-primary" style="width:100%;margin-bottom:6px;">
+              ⚡ Envoyer mon impulsion P2P (+10%)
+            </button>
+            <div id="p2p-coop-log" style="font-size:10px;color:#333;max-height:64px;overflow-y:auto;background:#fff;border:1px solid #ccd;padding:4px;margin-bottom:6px;">
+              Synchronisation temps réel active...
+            </div>
+            <div style="font-size:10px;border-top:1px dotted #aaa;padding-top:5px;">
+              Mon ID : <code id="p2p-my-id">...</code> · Pairs : <strong id="p2p-peers-count">1</strong>
+            </div>
+          </div>
+        </div>
+
+        <div class="y-sidebox">
+          <div class="y-sidebox-head">⚠️ Intégrité des Archives</div>
+          <div class="y-sidebox-body">
+            Les <strong>5 premières archives</strong> sont encore intactes. Plus vous descendez dans le catalogue, plus les souvenirs de 2046 deviennent <strong>en danger</strong> et illisibles.
+          </div>
+        </div>
+
+        <div class="y-sidebox">
+          <div class="y-sidebox-head">🚀 Frise 2006 → 2046</div>
+          <div class="y-sidebox-body">
+            <ul>
+              <li><strong>2006–2026</strong> : Science ouverte & micro-réseaux</li>
+              <li><strong>2027–2035</strong> : Concours Lépine, FabLabs & IA sobre</li>
+              <li><strong>2036–2046</strong> : Algues urbaines, Proxima b & Unité 2046</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="y-sidebox">
+          <div class="y-sidebox-head">💻 Accès Terminal (curl)</div>
+          <div class="y-sidebox-body">
+            Souvenirs trop instables ? Utilisez la sauvegarde CLI :<br />
+            <code id="sidebar-curl-cmd" style="display:block;margin-top:4px;background:#eee;padding:3px;word-break:break-all;"></code>
+          </div>
+        </div>
+      </aside>
+    </div>
+
+    <footer class="y-footer">
+      HMSA-2046! — Musée des Réussites de l'Humanité · La Nuit de l'Info 2026 (20e édition) ·
+      Portail accessible à toutes et tous
+    </footer>
+  </div>
+
+  <aside id="curator-widget" aria-label="Assistant IA M.E.M.O.-46"></aside>
+
+  <script type="module" src="/js/decay.js?v=2026j"></script>
+  <script type="module" src="/js/app.js?v=2026j"></script>
+  <script type="module" src="/js/curator.js"></script>
+  <script type="module" src="/js/p2p.js"></script>
+</body>
+</html>

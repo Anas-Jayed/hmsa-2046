@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ctrl+Alt+Lab — Jumeaux Numériques HMSA-2046!</title>
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+  <div class="y-topbar">
+    <div class="y-topbar-links">
+      <strong>Ctrl+Alt+Lab</strong> |
+      <a href="/">&larr; Retour au Bureau HMSA-2046</a> |
+      <a href="/museum.html">Portail Musée</a>
+    </div>
+  </div>
+
+  <div class="y-container">
+    <header class="y-masthead">
+      <h1 class="y-logo">HMSA-2046<span class="bang">!</span></h1>
+      <p class="y-tagline"><strong>Salle de Contrôle — Jumeaux Numériques d'Objets Connectés Imaginaires (2036–2043)</strong></p>
+    </header>
+
+    <section class="y-search-box" style="margin-top:12px;">
+      <div class="y-filter-row" id="device-switcher">
+        <a class="y-pill" href="?id=2036-maitrise-reves">🧠 2036 Neuro-Bandeau REM</a>
+        <a class="y-pill" href="?id=2037-telerobotique-humanoide">🤖 2037 Rig Haptique</a>
+        <a class="y-pill" href="?id=2038-pacte-ia-humanite">🔒 2038 Sentinelle Pacte IA</a>
+        <a class="y-pill" href="?id=2041-pionniers-k2-18b">🪐 2041 Transpondeur K2-18b</a>
+        <a class="y-pill" href="?id=2043-jumeaux-numeriques-p2p">🌍 2043 Nœud Urbain P2P</a>
+      </div>
+    </section>
+
+    <section id="twin-hud" class="y-sidebox" style="margin-top:12px;">
+      <div class="y-sidebox-head">📊 Télémétrie Temps Réel — Jumeau Numérique</div>
+      <div class="y-sidebox-body">
+        <div id="twin-controls"></div>
+        <canvas id="twin-chart" height="110"></canvas>
+      </div>
+    </section>
+  </div>
+
+  <script>
+    if (!new URLSearchParams(window.location.search).get("id")) {
+      window.history.replaceState({}, "", "?id=2036-maitrise-reves");
+    }
+    const curId = new URLSearchParams(window.location.search).get("id");
+    document.querySelectorAll("#device-switcher a").forEach((a) => {
+      if (a.getAttribute("href") === `?id=${curId}`) a.classList.add("active");
+    });
+  </script>
+  <script type="module" src="/js/twin.js?v=2026k"></script>
+</body>
+</html>

@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Windows 98 // HMSA-2046 Archive</title>
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="stylesheet" href="/css/98.css" />
+  <link rel="stylesheet" href="/css/boot.css" />
+  <link rel="stylesheet" href="/css/desktop.css" />
+  <link rel="stylesheet" href="/css/decay.css" />
+</head>
+<body class="win98-desktop">
+
+  <div id="boot-root">
+    <div id="crt-boot">
+      <div class="crt-scanlines"></div>
+      <div class="crt-terminal">
+        <pre class="ascii-banner">
+ _   _ __  __ ____    _       ____   ___  _  _    __
+| | | |  \/  / ___|  / \     |___ \ / _ \| || |  / /_
+| |_| | |\/| \___ \ / _ \ _____ __) | | | | || |_| '_ \
+|  _  | |  | |___) / ___ \_____/ __/| |_| |__   _| (_) |
+|_| |_|_|  |_|____/_/   \_\   |_____|\___/   |_|  \___/
+        </pre>
+        <div id="boot-log"></div>
+        <div id="boot-bar-wrap" class="hidden">
+          <span>MOUNTING 2046 ENGRAMS: </span>
+          <span id="boot-bar">[░░░░░░░░░░░░░░░░░░░░]</span>
+          <span id="boot-pct"> 0%</span>
+        </div>
+        <button id="skip-boot" type="button">[ESC / SKIP BOOT]</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="desktop-icons"></div>
+  <div id="windows-root"></div>
+
+  <aside id="curator-widget" aria-label="Assistant IA M.E.M.O.-46"></aside>
+
+  <div id="start-menu" class="hidden">
+    <div class="start-sidebar">
+      <span>Windows<strong>98</strong></span>
+    </div>
+    <ul class="start-items">
+      <li data-start="ie"><strong>Internet Explorer (HMSA-2046)</strong></li>
+      <li data-start="memories">2046 Memories</li>
+      <li data-start="computer">My Computer</li>
+      <li data-start="readme">README_2046.txt</li>
+      <li data-start="credits">Crédits & Sources</li>
+      <li class="sep"></li>
+      <li data-start="reboot">Reboot HMSA-BIOS...</li>
+    </ul>
+  </div>
+
+  <div id="taskbar">
+    <button id="start-btn" type="button"></button>
+    <div class="taskbar-divider"></div>
+    <div id="quick-launch">
+      <button id="ql-ie" class="ql-btn" type="button" title="Launch Internet Explorer"></button>
+      <button id="ql-desktop" class="ql-btn" type="button" title="Show Desktop"></button>
+    </div>
+    <div class="taskbar-divider"></div>
+    <div id="taskbar-windows"></div>
+    <div id="system-tray">
+      <span id="clock">00:00</span>
+    </div>
+  </div>
+
+  <script type="module" src="/js/boot.js?v=2026e"></script>
+  <script type="module" src="/js/desktop.js?v=2026e"></script>
+  <script type="module" src="/js/curator.js?v=2026e"></script>
+  <script type="module" src="/js/p2p.js?v=2026e"></script>
+</body>
+</html>

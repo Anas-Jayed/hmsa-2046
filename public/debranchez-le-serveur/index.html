@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Débranchez le serveur ! — Hub P2P HMSA-2046</title>
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+  <div class="y-topbar">
+    <div class="y-topbar-links">
+      <strong>Débranchez le serveur !</strong> |
+      <a href="/">&larr; Retour au Bureau HMSA-2046</a> |
+      <a href="/museum.html">Portail Musée</a>
+    </div>
+    <div class="y-topbar-links">
+      <span id="p2p-ticker">P2P Sans Serveur : Connexion...</span>
+    </div>
+  </div>
+
+  <div class="y-container">
+    <header class="y-masthead">
+      <h1 class="y-logo">HMSA-2046<span class="bang">!</span></h1>
+      <p class="y-tagline"><strong>Synchronisation 100% Sans Serveur</strong> — HTTPS/SSE Relay + WebRTC PeerJS + BroadcastChannel</p>
+    </header>
+
+    <div class="y-grid" style="margin-top:14px;">
+      <section id="p2p-notes" class="y-sidebox">
+        <div class="y-sidebox-head">📝 Livre d'Or Temps Réel (Zéro Base de Données)</div>
+        <div class="y-sidebox-body">
+          <div id="notes-list" style="min-height:140px;margin-bottom:8px;"></div>
+          <form id="note-form" style="display:flex;gap:6px;">
+            <input id="note-input" type="text" placeholder="Écrivez un message synchronisé en temps réel..." style="flex:1;padding:5px;" />
+            <button type="submit" class="y-btn-primary">Publier en P2P</button>
+          </form>
+        </div>
+      </section>
+
+      <aside class="y-sidebox" id="p2p-coop-box">
+        <div class="y-sidebox-head">⚡ Batterie Collective P2P (Reset 30 min)</div>
+        <div class="y-sidebox-body">
+          <p style="margin:0 0 6px;">Chaque visiteur peut envoyer <strong>1 impulsion</strong> par cycle de 30 min pour maintenir l'archive 2046 en ligne sans serveur :</p>
+          <div style="display:flex;justify-content:space-between;font-size:11px;margin-bottom:3px;">
+            <span>Charge P2P : <strong id="p2p-energy-val">0%</strong></span>
+            <span>Reset : <strong id="p2p-reset-timer">30:00</strong></span>
+          </div>
+          <div class="y-meter-track" style="width:100%;height:14px;margin-bottom:6px;">
+            <div id="p2p-energy-fill" class="y-meter-fill" style="width:0%;background:#0066cc;"></div>
+          </div>
+          <button id="p2p-pulse-btn" type="button" class="y-btn-primary" style="width:100%;margin-bottom:6px;">
+            ⚡ Envoyer mon impulsion P2P (+10%)
+          </button>
+          <div id="p2p-coop-log" style="font-size:10px;color:#333;max-height:90px;overflow-y:auto;background:#fff;border:1px solid #ccd;padding:4px;margin-bottom:6px;">
+            Synchronisation temps réel active...
+          </div>
+          <div style="font-size:10px;border-top:1px dotted #aaa;padding-top:5px;">
+            Mon ID : <code id="p2p-my-id">...</code> · Pairs : <strong id="p2p-peers-count">1</strong>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </div>
+
+  <script type="module" src="/js/p2p.js"></script>
+</body>
+</html>

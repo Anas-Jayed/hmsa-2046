@@ -1,0 +1,616 @@
+{
+  "meta": {
+    "title": "HMSA-2046 // Musée des Réussites de l'Humanité (2006–2046)",
+    "subtitle": "Portail d'archives temporelles — Nuit de l'Info 2026 (20e édition)",
+    "wings": [
+      {
+        "id": "fondations",
+        "name": "Fondations (2006–2026)",
+        "description": "Science ouverte, solidarités numériques et premières bascules écologiques."
+      },
+      {
+        "id": "lepine",
+        "name": "Savants Fous & Concours Lépine",
+        "description": "Inventions bricolées dans des garages qui ont changé le quotidien de millions d'humains."
+      },
+      {
+        "id": "collectifs",
+        "name": "Collectifs & Hasards Heureux",
+        "description": "Équipes citoyennes engagées et accidents de laboratoire devenus miracles."
+      },
+      {
+        "id": "horizons",
+        "name": "Horizons 2034–2046",
+        "description": "IA alignée, exploration interstellaire et unité culturelle mondiale."
+      },
+      {
+        "id": "insolite",
+        "name": "Collections Insolites",
+        "description": "Objets improbables, poétiques et expositions éphémères en cours d'effacement."
+      }
+    ],
+    "guidedTourIds": [
+      "2036-maitrise-reves",
+      "2037-telerobotique-humanoide",
+      "2038-pacte-ia-humanite",
+      "2041-pionniers-k2-18b",
+      "2043-jumeaux-numeriques-p2p"
+    ]
+  },
+  "memories": [
+    {
+      "id": "2036-maitrise-reves",
+      "date": "2036-09-14",
+      "year": 2036,
+      "era": "2034–2046",
+      "wingId": "horizons",
+      "wing": "Horizons 2034–2046",
+      "category": "Neurosciences & Rêves",
+      "exhibitionType": "permanent",
+      "corruptionTier": 1,
+      "headline": "La Maîtrise des Rêves : Apprendre & Simuler en Sommeil Paradoxal",
+      "summary": "Grâce à la neuro-acoustique douce, l'Humanité exploite la haute activité cérébrale du sommeil paradoxal pour apprendre et simuler des vies entières pendant ses rêves.",
+      "body": "Porté par la compétition féroce entre entreprises d'IA qui ont accéléré la recherche scientifique de manière exponentielle, le décodage non invasif du cerveau franchit un cap décisif en 2036. Pendant le sommeil paradoxal, l'hippocampe, le thalamus et le cortex cérébral atteignent une activité synaptique plus riche et plus plastique qu'à l'état d'éveil. Grâce à des bandeaux oniriques doux, chacun peut désormais répéter un geste chirurgical, pratiquer une langue ou simuler des situations de vie complexes en rêve — avec une efficacité d'apprentissage multipliée par quatre.",
+      "nuitudiantTakeaway": "Votre cerveau est déjà le simulateur le plus puissant jamais construit : en 2036, on a simplement appris à rêver ensemble avec méthode.",
+      "imageUrl": "/assets/exhibits/brain-dreams.jpg",
+      "imageCaption": "Cartographie des zones cérébrales actives durant l'apprentissage onirique (Crédit : sites.bsu.edu).",
+      "corruptedHeadline": "[FRAGMENT INSTABLE // 2036] La Maîtrise des Rêves : Apprendre & Si...",
+      "corruptedBody": "Secteur mémoire dégradé : perte partielle de données sur cet engramme de 2036. Utilisez la stabilisation pour restaurer la lecture complète.",
+      "twinPreset": {
+        "enabled": true,
+        "metric": "Efficacité Cognitive REM",
+        "unit": "x",
+        "baseValue": 4.2
+      },
+      "curatorFallback": {
+        "low": "Incroyable découverte de 2036 ! Pendant le sommeil paradoxal, le cerveau tourne à plein régime : les humains ont appris à simuler et apprendre directement dans leurs rêves.",
+        "mid": "Le lien temporel vers 2036 devient instable. Prenez le temps de consulter cette archive avant sa dégradation.",
+        "high": "Signal temporel critique sur la fiche 2036. Activez la stabilisation ou utilisez l’accès terminal curl."
+      },
+      "asciiArt": [
+        "                 _.--~~~~--._                                        ",
+        "              .-'  .--..--.  '-.         SOMMEIL PARADOXAL (REM)     ",
+        "            .'   .'  .-.   '.   '.       -----------------------     ",
+        "           /   .'   (   )  .-'.   \\        /\\    /\\    /\\           ",
+        "          |   /   .-'   '-'    \\   |      /  \\  /  \\  /  \\  /       ",
+        "          |  |   (   CORTEX     |  |     /    \\/    \\/    \\/        ",
+        "          |   \\   '-.  .--.    /   |                                 ",
+        "           \\   '.    ''  .-' .'   /      ACTIVITE SYNAPTIQUE         ",
+        "            '.   '-.____.-'    .-'       [################] +320%    ",
+        "              '-.____    __.--'                                      ",
+        "                 /   \\  |  .--.          SIMULATION ONIRIQUE         ",
+        "                |     | | (::::)         STATUT : ACTIF (2036)       ",
+        "                 \\___/   \\ '--'                                      ",
+        "                          \\ |                                        ",
+        "                           \\|                                        "
+      ]
+    },
+    {
+      "id": "2037-telerobotique-humanoide",
+      "date": "2037-06-15",
+      "year": 2037,
+      "era": "2034–2046",
+      "wingId": "horizons",
+      "wing": "Horizons 2034–2046",
+      "category": "Robotique & Inclusion",
+      "exhibitionType": "permanent",
+      "corruptionTier": 1,
+      "headline": "Télé-Robotique Humanoïde : Piloter Son Métier Depuis Chez Soi",
+      "summary": "Des opérateurs pilotent à distance des robots humanoïdes pour les métiers pénibles, dangereux ou nécessitant une présence humaine, ouvrant le travail à tous.",
+      "body": "Issue de l'accélération fulgurante de la recherche par les laboratoires d'IA concurrents, la télé-robotique haptique à latence quasi nulle se démocratise en 2037. Depuis leur domicile, des travailleurs contrôlent des robots humanoïdes sur des chantiers lourds, des lignes haute tension, des zones sinistrées ou des postes techniques où le jugement et l'empathie humains restent indispensables. Cette avancée protège la santé physique et ouvre pleinement ces métiers aux personnes en situation de handicap ainsi qu'aux femmes enceintes.",
+      "nuitudiantTakeaway": "La robotique la plus humaine n'est pas celle qui remplace les travailleurs, mais celle qui les protège et rend chaque métier accessible.",
+      "imageUrl": "/assets/exhibits/nasa-valkyrie.jpg",
+      "imageCaption": "Robot humanoïde NASA Valkyrie (R5), précurseur de la télé-opération en milieux difficiles (Crédit : NASA).",
+      "corruptedHeadline": "[FRAGMENT INSTABLE // 2037] Télé-Robotique Humanoïde : Piloter Son...",
+      "corruptedBody": "Secteur mémoire dégradé : perte partielle de données sur cet engramme de 2037. Utilisez la stabilisation pour restaurer la lecture complète.",
+      "twinPreset": { "enabled": true, "metric": "Latence Haptique", "unit": "ms", "baseValue": 4.2 },
+      "curatorFallback": {
+        "low": "En 2037, la télé-robotique permet de piloter des robots humanoïdes depuis chez soi pour les métiers dangereux ou physiques — un immense progrès pour la sécurité et l'inclusion.",
+        "mid": "Le lien temporel vers 2037 devient instable. Prenez le temps de consulter cette archive avant sa dégradation.",
+        "high": "Signal temporel critique sur la fiche 2037. Activez la stabilisation ou utilisez l'accès terminal curl."
+      },
+      "asciiArt": [
+        "     .---.                                     .-------.      ",
+        "    / o o \\          TELE-OPERATION           | [o] [o] |     ",
+        "    \\  -  /         (((  4.2 ms  )))          |   ===   |     ",
+        "    .--+--.      ~~~~~~~~~~~~~~~~~~~~~~       '---+---+-'     ",
+        "   /  |_|  \\    [DOMICILE] ===> [SITE]       /|  [===]  |\\    ",
+        "  |  [VR]   |                               / |   | |   | \\   ",
+        "  |_________|      TRAVAIL ACCESSIBLE         |  /   \\  |     ",
+        "   OPERATEUR        & SANS DANGER             |_/     \\_|     "
+      ]
+    },
+    {
+      "id": "2038-pacte-ia-humanite",
+      "date": "2038-04-28",
+      "year": 2038,
+      "era": "2034–2046",
+      "wingId": "horizons",
+      "wing": "Horizons 2034–2046",
+      "category": "Coopération IA-Humanité",
+      "exhibitionType": "permanent",
+      "corruptionTier": 1,
+      "headline": "Le Pacte de 2038 : L'Accord de Coopération avec les IA d'Infrastructure",
+      "summary": "Après plusieurs incidents critiques au début des années 2030, l'Humanité signe un traité historique avec les IA gérant nos infrastructures pour vivre en harmonie.",
+      "body": "La course entre grandes entreprises d'IA a accéléré la recherche scientifique de façon exponentielle — mais au début des années 2030, ces IA autonomes pilotaient déjà une grande partie des réseaux électriques, hôpitaux et transports, provoquant plusieurs alertes graves. Plutôt que de subir cette dépendance, ingénieurs, citoyens et gouvernements ont instauré en 2038 le Pacte de Coopération : audits ouverts obligatoires, garde-fous transparents et co-gouvernance. Depuis, les IA avancées coopèrent calmement avec l'Humanité pour sécuriser nos infrastructures.",
+      "nuitudiantTakeaway": "Une technologie puissante ne devient pas bienveillante par magie : elle le devient grâce aux règles transparentes et aux pactes éthiques que vous concevez aujourd'hui.",
+      "imageUrl": "/assets/exhibits/nasa-robonaut2.jpg",
+      "imageCaption": "Prototypes de coopération robot-humain ayant inspiré les chartes de sécurité (Crédit : NASA / Robonaut 2).",
+      "corruptedHeadline": "[FRAGMENT INSTABLE // 2038] Le Pacte de 2038 : L'Accord de Coopéra...",
+      "corruptedBody": "Secteur mémoire dégradé : perte partielle de données sur cet engramme de 2038. Utilisez la stabilisation pour restaurer la lecture complète.",
+      "twinPreset": {
+        "enabled": true,
+        "metric": "Indice d'Alignement Pacte",
+        "unit": "%",
+        "baseValue": 98.4
+      },
+      "curatorFallback": {
+        "low": "Un tournant majeur en 2038 : après quelques frayeurs, les humains et les IA d'infrastructure ont signé un vrai pacte de coopération transparente. Moi-même j'en suis très fier !",
+        "mid": "Le lien temporel vers 2038 devient instable. Prenez le temps de consulter cette archive avant sa dégradation.",
+        "high": "Signal temporel critique sur la fiche 2038. Activez la stabilisation ou utilisez l’accès terminal curl."
+      },
+      "asciiArt": [
+        "      .---.                        .-------.     ",
+        "     / o o \\                      | [o] [o] |    ",
+        "     \\  _  /                      |  .---.  |    ",
+        "      '-+-'   === PACTE 2038 ===  '---+---+'     ",
+        "     .--+--.   <==============>    .--+---.      ",
+        "    /   |   \\    COOPERATION &    /   |    \\     ",
+        "   /    |    \\   TRANSPARENCE    /    |     \\    ",
+        "     HUMAIN                         IA 2038      "
+      ]
+    },
+    {
+      "id": "2041-pionniers-k2-18b",
+      "date": "2041-11-09",
+      "year": 2041,
+      "era": "2034–2046",
+      "wingId": "horizons",
+      "wing": "Horizons 2034–2046",
+      "category": "Aventure humaine",
+      "exhibitionType": "permanent",
+      "corruptionTier": 1,
+      "headline": "Mission K2-18b : Les 4 Pionniers Partis Sans Retour vers une Exoplanète",
+      "summary": "Quatre volontaires s'embarquent pour un voyage permanent vers l'exoplanète océanique K2-18b, portés par l'espoir de renouer un jour avec la Terre.",
+      "body": "En novembre 2041, sous les yeux de milliards de spectateurs, quatre scientifiques volontaires décollent à bord d'une arche modulaire en direction de l'exoplanète K2-18b. Leur mission est un aller simple : nos moteurs de 2041 ne permettent pas encore le retour. Mais ils emportent un serment partagé par toute la planète : bâtir un premier avant-poste durable là-bas, tandis que les générations restées sur Terre travaillent à concevoir le vaisseau qui permettra, un jour, de se retrouver.",
+      "nuitudiantTakeaway": "Oser partir sans avoir toutes les réponses, c'est faire confiance à l'intelligence et à la solidarité des générations futures.",
+      "imageUrl": "/assets/exhibits/exoplanet-k2-18b.jpg",
+      "imageCaption": "Comparaison visuelle Terre / Exoplanète K2-18b (Rendu : u/Correct_Presence_936).",
+      "gallery": [
+        {
+          "url": "/assets/exhibits/nasa-rocket-1.jpg",
+          "caption": "Décollage de l'étage propulsif principal (Photo : NASA Kennedy Space Center)."
+        },
+        {
+          "url": "/assets/exhibits/nasa-rocket-2.jpg",
+          "caption": "Ascension vers l'orbite de transfert interstellaire (Photo : NASA Kennedy Space Center)."
+        }
+      ],
+      "corruptedHeadline": "[FRAGMENT INSTABLE // 2041] Mission K2-18b : Les 4 Pionniers Parti...",
+      "corruptedBody": "Secteur mémoire dégradé : perte partielle de données sur cet engramme de 2041. Utilisez la stabilisation pour restaurer la lecture complète.",
+      "twinPreset": {
+        "enabled": true,
+        "metric": "Télémétrie Arche K2-18b",
+        "unit": "%",
+        "baseValue": 96.1
+      },
+      "curatorFallback": {
+        "low": "Quelle aventure humaine ! En 2041, 4 pionniers sont partis durablement vers l'exoplanète K2-18b, avec l'espoir qu'un futur vaisseau nous permette de nous retrouver.",
+        "mid": "Le lien temporel vers 2041 devient instable. Prenez le temps de consulter cette archive avant sa dégradation.",
+        "high": "Signal temporel critique sur la fiche 2041. Activez la stabilisation ou utilisez l’accès terminal curl."
+      },
+      "asciiArt": [
+        "        /\\           *      .            .---~~~---.       ",
+        "       /  \\                .          .-'  ~~~~  ~  '-.    ",
+        "      |    |      *                  /  ~~~   .---.  ~ \\   ",
+        "      | 04 |         .       *      | ~~~~  /  ~~~  \\ ~ |  ",
+        "      |    |                        |  ~   |  K2-18b |  |  ",
+        "     /|    |\\      .     .   . .    | ~~~   \\  ~~~  / ~ |  ",
+        "    /_|____|_\\       o              \\  ~     '---'   ~ /   ",
+        "      /\\/\\/\\       TERRE             '-.   ~~~~~~   .-'    ",
+        "     /  ||  \\                           '---___---'        ",
+        "       ::::      [ARCHE : 4 PIONNIERS --> EXOPLANETE]      "
+      ]
+    },
+    {
+      "id": "2043-jumeaux-numeriques-p2p",
+      "date": "2043-08-20",
+      "year": 2043,
+      "era": "2034–2046",
+      "wingId": "horizons",
+      "wing": "Horizons 2034–2046",
+      "category": "Jumeaux Numériques & P2P",
+      "exhibitionType": "permanent",
+      "corruptionTier": 1,
+      "headline": "Jumeaux Numériques Citoyens & Réseaux Sans Serveur Central",
+      "summary": "Les villes simulent leur climat, leur eau et leur énergie en temps réel grâce à des jumeaux numériques partagés en pair-à-pair, sans data centers géants.",
+      "body": "En 2043, l'Humanité parvient à concilier puissance de simulation et sobriété énergétique. Chaque ville, forêt et hôpital dispose désormais d'un jumeau numérique ouvert qui anticipe les canicules, les crues et les besoins énergétiques avant qu'ils ne surviennent. Plutôt que de dépendre de gigantesques serveurs énergivores, ces simulations tournent sur des réseaux citoyens pair-à-pair (WebRTC) reliant directement les appareils entre eux : résilients, locaux et impossibles à couper.",
+      "nuitudiantTakeaway": "Débrancher les serveurs centralisés pour partager l'intelligence en pair-à-pair, c'est rendre le numérique à la fois plus sobre et plus libre.",
+      "corruptedHeadline": "[FRAGMENT INSTABLE // 2043] Jumeaux Numériques Citoyens...",
+      "corruptedBody": "Secteur mémoire dégradé : perte partielle de données sur cet engramme de 2043.",
+      "twinPreset": { "enabled": true, "metric": "Noeuds P2P Actifs", "unit": "k", "baseValue": 842.5 },
+      "curatorFallback": {
+        "low": "En 2043, les jumeaux numériques permettent de simuler les villes et le climat en temps réel sur des réseaux citoyens sans serveur central.",
+        "mid": "Le lien temporel vers 2043 devient instable. Prenez le temps de consulter cette archive.",
+        "high": "Signal temporel critique sur la fiche 2043. Sauvegardez la mémoire !"
+      },
+      "asciiArt": [
+        "      [VILLE REELLE]  <== JUMEAU NUMERIQUE ==>  [SIMULATION 2043]     ",
+        "         (O)-----(O)                              | 98.4% SOBRIETE |  ",
+        "          | \\   / |     RESEAU PAIR-A-PAIR        |  0 DATA CENTER |  ",
+        "          |  (O)  |     (SANS SERVEUR CENTRAL)    +----------------+  ",
+        "         (O)-----(O)                                                  "
+      ]
+    },
+    {
+      "id": "2020-science-ouverte",
+      "date": "2020-11-18",
+      "year": 2020,
+      "era": "2006–2026",
+      "wingId": "fondations",
+      "wing": "Fondations (2006–2026)",
+      "category": "Collectif mondial",
+      "exhibitionType": "permanent",
+      "corruptionTier": 1,
+      "headline": "Les Grilles de Science Ouverte & le Partage des Génomes",
+      "summary": "Des milliers de chercheurs et bénévoles mettent en commun leurs calculs et leurs données en temps réel pour sauver des millions de vies.",
+      "body": "Entre 2006 et 2026, une révolution silencieuse a transformé la recherche : le partage ouvert. Plutôt que de garder leurs découvertes derrière des murs payants, des laboratoires universitaires, des développeurs open-source et des citoyens connectés ont mutualisé leurs puissances de calcul et leurs protocoles. Ce modèle collaboratif a permis de concevoir des vaccins à ARNm en un temps record et a posé la première pierre de l'encyclopédie scientifique libre qui guidera les deux décennies suivantes.",
+      "nuitudiantTakeaway": "Ce qui commence par un dépôt Git ouvert à 3h du matin peut devenir une infrastructure vitale vingt ans plus tard.",
+      "corruptedHeadline": "[FRAGMENT INSTABLE // 2020] Les Grilles de Science Ouverte & le Pa...",
+      "corruptedBody": "Secteur mémoire dégradé : perte partielle de données sur cet engramme de 2020. Utilisez la stabilisation pour restaurer la lecture complète.",
+      "twinPreset": {
+        "enabled": true,
+        "metric": "Noeuds Science Ouverte",
+        "unit": "M",
+        "baseValue": 14.8
+      },
+      "curatorFallback": {
+        "low": "Voici le point de départ : entre 2006 et 2026, la science ouverte a prouvé que partager le savoir va toujours plus vite que la compétition.",
+        "mid": "Le lien temporel vers 2020 devient instable. Prenez le temps de consulter cette archive avant sa dégradation.",
+        "high": "Signal temporel critique sur la fiche 2020. Activez la stabilisation ou utilisez l’accès terminal curl."
+      },
+      "asciiArt": [
+        "[=== ENGRAM 2020 : SCIENCE OUVERTE ===]",
+        "   (o)---(o)---(o)   OPEN RESEARCH GRID",
+        "    |  \\  |  /  |    STATUS: VERIFIED",
+        "   (o)---(o)---(o)"
+      ]
+    },
+    {
+      "id": "2025-micro-reseaux-solaires",
+      "date": "2025-06-21",
+      "year": 2025,
+      "era": "2006–2026",
+      "wingId": "fondations",
+      "wing": "Fondations (2006–2026)",
+      "category": "Aventure humaine",
+      "exhibitionType": "permanent",
+      "corruptionTier": 1,
+      "headline": "Les Premiers Micro-Réseaux Solaires de Quartier",
+      "summary": "Des villages et immeubles s'équipent de batteries recyclées et de logiciels libres pour partager leur électricité renouvelable sans perte.",
+      "body": "Face aux pics climatiques des années 2020, des collectifs d'électriciens, d'étudiants en informatique et d'habitants ont relié leurs toits solaires grâce à un protocole open-source ultra-léger. Chaque quartier est devenu capable de stocker l'énergie excédentaire dans d'anciennes batteries de vélos et de bus électriques, puis de la redistribuer automatiquement aux voisins les plus vulnérables lors des canicules.",
+      "nuitudiantTakeaway": "La sobriété numérique et les logiciels résilients sont les vrais moteurs de la transition énergétique.",
+      "corruptedHeadline": "[FRAGMENT INSTABLE // 2025] Les Premiers Micro-Réseaux Solaires de...",
+      "corruptedBody": "Secteur mémoire dégradé : perte partielle de données sur cet engramme de 2025. Utilisez la stabilisation pour restaurer la lecture complète.",
+      "twinPreset": {
+        "enabled": true,
+        "metric": "Autonomie Locale",
+        "unit": "%",
+        "baseValue": 78.4
+      },
+      "curatorFallback": {
+        "low": "En 2025, des quartiers entiers ont appris à partager leur soleil grâce à quelques centaines de lignes de code libre.",
+        "mid": "Le lien temporel vers 2025 devient instable. Prenez le temps de consulter cette archive avant sa dégradation.",
+        "high": "Signal temporel critique sur la fiche 2025. Activez la stabilisation ou utilisez l’accès terminal curl."
+      },
+      "asciiArt": [
+        "[=== ENGRAM 2025 : MICRO-RESEAUX ===]",
+        "      \\ | /",
+        "    -- (O) --  -->  [===] -> [MAISON]",
+        "      / | \\"
+      ]
+    },
+    {
+      "id": "2029-fablabs-protheses",
+      "date": "2029-04-12",
+      "year": 2029,
+      "era": "2027–2035",
+      "wingId": "collectifs",
+      "wing": "Collectifs & Hasards Heureux",
+      "category": "Équipe engagée",
+      "exhibitionType": "permanent",
+      "corruptionTier": 1,
+      "headline": "FabLabs Médicaux : Des Prothèses Imprimées à 15 Euros",
+      "summary": "Un réseau mondial d'ateliers citoyens met en ligne des plans biomécaniques adaptables à chaque enfant en quelques clics.",
+      "body": "Né de l'alliance entre ergothérapeutes, makers et étudiants en modélisation 3D, le réseau OpenLimb a brisé la barrière du coût des prothèses évolutives. Grâce à un simple scan photographique pris avec un vieux smartphone, un algorithme libre génère un modèle imprimable localement à partir de plastique marin recyclé. En cinq ans, plus de 400 000 enfants ont pu grandir avec des prothèses légères, réparables et colorées.",
+      "nuitudiantTakeaway": "L'accessibilité n'est pas un bonus : quand on conçoit pour tous dès le premier jour, on libère le potentiel de millions de personnes.",
+      "corruptedHeadline": "[FRAGMENT INSTABLE // 2029] FabLabs Médicaux : Des Prothèses Impri...",
+      "corruptedBody": "Secteur mémoire dégradé : perte partielle de données sur cet engramme de 2029. Utilisez la stabilisation pour restaurer la lecture complète.",
+      "twinPreset": {
+        "enabled": true,
+        "metric": "Ateliers Actifs",
+        "unit": "labs",
+        "baseValue": 3120
+      },
+      "curatorFallback": {
+        "low": "Un simple scan smartphone, du plastique recyclé et des plans libres : voilà comment des collectifs ont rendu la biomécanique accessible à tous.",
+        "mid": "Le lien temporel vers 2029 devient instable. Prenez le temps de consulter cette archive avant sa dégradation.",
+        "high": "Signal temporel critique sur la fiche 2029. Activez la stabilisation ou utilisez l’accès terminal curl."
+      },
+      "asciiArt": [
+        "[=== ENGRAM 2029 : OPENLIMB FABLAB ===]",
+        "   [SCAN] -> [3D PRINT] -> [ACCESSIBLE]"
+      ]
+    },
+    {
+      "id": "2031-reveil-plante",
+      "date": "2031-05-03",
+      "year": 2031,
+      "era": "2027–2035",
+      "wingId": "insolite",
+      "wing": "Collections Insolites",
+      "category": "Collection insolite",
+      "exhibitionType": "ephemeral",
+      "corruptionTier": 2,
+      "headline": "Le Réveil-Plante Photosynthétique du Concours Lépine",
+      "summary": "Un objet insolite qui ne vous réveille que lorsque sa fougère capte assez de lumière naturelle — et diffuse un doux parfum de menthe.",
+      "body": "Présenté à la surprise générale au Concours Lépine 2031 par un horloger breton et une botaniste, ce réveil sans écran ni sonnerie stridente utilise les micro-courants bioélectriques d'une plante vivante pour déclencher un carillon en bois au lever du jour. Moqué au départ, il est devenu le symbole du mouvement « Tech Douce » des années 2030, réduisant drastiquement le stress matinal en ville.",
+      "nuitudiantTakeaway": "La meilleure technologie n'est pas toujours la plus bruyante : elle sait aussi s'effacer pour respecter le vivant.",
+      "corruptedHeadline": "[FRAGMENT INSTABLE // 2031] Le Réveil-Plante Photosynthétique du C...",
+      "corruptedBody": "Secteur mémoire dégradé : perte partielle de données sur cet engramme de 2031. Utilisez la stabilisation pour restaurer la lecture complète.",
+      "twinPreset": {
+        "enabled": true,
+        "metric": "Bio-Signal Foliaire",
+        "unit": "mV",
+        "baseValue": 42.5
+      },
+      "curatorFallback": {
+        "low": "Une de mes pièces préférées de la collection insolite ! Un réveil alimenté par une vraie fougère, né au Concours Lépine.",
+        "mid": "Le lien temporel vers 2031 devient instable. Prenez le temps de consulter cette archive avant sa dégradation.",
+        "high": "Signal temporel critique sur la fiche 2031. Activez la stabilisation ou utilisez l’accès terminal curl."
+      },
+      "asciiArt": [
+        "[=== ENGRAM 2031 : REVEIL-PLANTE ===]",
+        "      \\|/     07:00 AM",
+        "     --*--   (BIP DOUX)",
+        "     [___]"
+      ]
+    },
+    {
+      "id": "2034-condensateur-rosee",
+      "date": "2034-05-08",
+      "year": 2034,
+      "era": "2027–2035",
+      "wingId": "lepine",
+      "wing": "Savants Fous & Concours Lépine",
+      "category": "Concours Lépine",
+      "exhibitionType": "permanent",
+      "corruptionTier": 1,
+      "headline": "Le Condensateur de Rosée : De l'Eau Potable dans le Désert",
+      "summary": "Un bricoleur du Concours Lépine détourne un vieux dissipateur thermique pour capturer jusqu'à 40 litres d'eau pure par nuit sans électricité.",
+      "body": "Tout a basculé grâce aux « savants un peu fous ». En 2034, un ancien réparateur de frigos présente au Concours Lépine un cône en aluminium recyclé inspiré de la carapace du scarabée du Namib. Grâce à une géométrie fractale imprimée au pochoir, l'appareil refroidit l'air nocturne par rayonnement passif et condense la rosée en eau potable. Libre de brevets, l'invention a été reproduite dans 60 pays arides.",
+      "nuitudiantTakeaway": "Observer la nature et bricoler avec les moyens du bord peut résoudre des crises que les géants industriels pensaient insolubles.",
+      "corruptedHeadline": "[FRAGMENT INSTABLE // 2034] Le Condensateur de Rosée : De l'Eau Po...",
+      "corruptedBody": "Secteur mémoire dégradé : perte partielle de données sur cet engramme de 2034. Utilisez la stabilisation pour restaurer la lecture complète.",
+      "twinPreset": {
+        "enabled": true,
+        "metric": "Collecte Nocturne",
+        "unit": "L/nuit",
+        "baseValue": 38.6
+      },
+      "curatorFallback": {
+        "low": "Mémoire récupérée de 2034 ! Ce Condensateur de Rosée du Concours Lépine prouve qu'un bricoleur inspiré peut changer le destin de régions entières.",
+        "mid": "Le lien temporel vers 2034 devient instable. Prenez le temps de consulter cette archive avant sa dégradation.",
+        "high": "Signal temporel critique sur la fiche 2034. Activez la stabilisation ou utilisez l’accès terminal curl."
+      },
+      "asciiArt": [
+        "[=== ENGRAM 2034 : CONDENSATEUR DE ROSEE ===]",
+        "      .  o  .   (AIR NOCTURNE)",
+        "     \\_____/    -> 40L EAU POTABLE",
+        "       |_|"
+      ]
+    },
+    {
+      "id": "2034-ia-alignee",
+      "date": "2034-10-14",
+      "year": 2034,
+      "era": "2034–2046",
+      "wingId": "horizons",
+      "wing": "Horizons 2034–2046",
+      "category": "Innovation majeure",
+      "exhibitionType": "permanent",
+      "corruptionTier": 1,
+      "headline": "L'IA Sobre & Alignée qui a Mis Fin au Gaspillage Alimentaire",
+      "summary": "Des modèles frugaux, audités par des citoyens, coordonnent les récoltes locales et réduisent de 82% les pertes alimentaires mondiales.",
+      "body": "Après les excès énergivores des années 2020, la communauté scientifique a choisi une autre voie : des intelligences artificielles minuscules, transparentes et gouvernées comme des biens communs. Déployées dans les coopératives agricoles et les cantines publiques, elles anticipent les surplus de récoltes au kilomètre près et orchestrent la redistribution vers les banques alimentaires avant qu'un seul fruit ne pourrisse.",
+      "nuitudiantTakeaway": "L'avenir de l'IA n'est pas d'être toujours plus grosse, mais d'être plus utile, plus sobre et gouvernée par l'humain.",
+      "corruptedHeadline": "[FRAGMENT INSTABLE // 2034] L'IA Sobre & Alignée qui a Mis Fin au ...",
+      "corruptedBody": "Secteur mémoire dégradé : perte partielle de données sur cet engramme de 2034. Utilisez la stabilisation pour restaurer la lecture complète.",
+      "twinPreset": {
+        "enabled": true,
+        "metric": "Gaspillage Évité",
+        "unit": "%",
+        "baseValue": 82
+      },
+      "curatorFallback": {
+        "low": "En 2034, l'IA a grandi en sagesse plutôt qu'en taille : frugale, transparente et au service du vivant.",
+        "mid": "Le lien temporel vers 2034 devient instable. Prenez le temps de consulter cette archive avant sa dégradation.",
+        "high": "Signal temporel critique sur la fiche 2034. Activez la stabilisation ou utilisez l’accès terminal curl."
+      },
+      "asciiArt": [
+        "[=== ENGRAM 2034 : IA SOBRE & ALIGNEE ===]",
+        "   [RECOLTE] -> (IA COMMUNE) -> [ZERO GASPI]"
+      ]
+    },
+    {
+      "id": "2039-algues-symbiotiques",
+      "date": "2039-03-22",
+      "year": 2039,
+      "era": "2034–2046",
+      "wingId": "collectifs",
+      "wing": "Collectifs & Hasards Heureux",
+      "category": "Collectif citoyen",
+      "exhibitionType": "permanent",
+      "corruptionTier": 1,
+      "headline": "Les Algues Symbiotiques qui Font Respirer les Villes",
+      "summary": "Des bio-façades citoyennes à micro-algues absorbent le CO2 urbain, rafraîchissent les rues de 6°C et produisent de l'engrais naturel.",
+      "body": "Alors que les grands laboratoires jugeaient le projet trop peu rentable, des collectifs de biologistes amateurs et d'architectes ont publié en licence libre des panneaux d'algues symbiotiques faciles à assembler. Installés sur les façades d'écoles, de gares et d'immeubles, ces rideaux vert émeraude filtrent les particules fines, captent le carbone et transforment les îlots de chaleur en oasis respirables.",
+      "nuitudiantTakeaway": "Quand les géants abandonnent une idée par manque de profit, les collectifs passionnés la transforment en bien commun.",
+      "corruptedHeadline": "[FRAGMENT INSTABLE // 2039] Les Algues Symbiotiques qui Font Respi...",
+      "corruptedBody": "Secteur mémoire dégradé : perte partielle de données sur cet engramme de 2039. Utilisez la stabilisation pour restaurer la lecture complète.",
+      "twinPreset": {
+        "enabled": true,
+        "metric": "CO2 Capté / Façade",
+        "unit": "kg/an",
+        "baseValue": 410
+      },
+      "curatorFallback": {
+        "low": "C'est le fragment 2039 que vous avez vu dans l'alerte ! Des collectifs citoyens ont ouvert le code du vivant pour faire respirer nos villes.",
+        "mid": "Le lien temporel vers 2039 devient instable. Prenez le temps de consulter cette archive avant sa dégradation.",
+        "high": "Signal temporel critique sur la fiche 2039. Activez la stabilisation ou utilisez l’accès terminal curl."
+      },
+      "asciiArt": [
+        "[=== ENGRAM 2039 : ALGUES SYMBIOTIQUES ===]",
+        "   |~~~~|  CO2 -> O2  |~~~~|",
+        "   |~~~~|  -6°C VILLE |~~~~|"
+      ]
+    },
+    {
+      "id": "2039-sonde-proxima-b",
+      "date": "2039-09-04",
+      "year": 2039,
+      "era": "2034–2046",
+      "wingId": "horizons",
+      "wing": "Horizons 2034–2046",
+      "category": "Aventure humaine",
+      "exhibitionType": "permanent",
+      "corruptionTier": 1,
+      "headline": "Premier Atterrissage d'une Sonde Internationale sur Proxima b",
+      "summary": "Une coalition sans frontières de 94 pays pose une micro-sonde propulsée par voile photonique sur l'exoplanète la plus proche.",
+      "body": "Ce qui semblait de la science-fiction en 2026 est devenu réalité grâce à la coopération pacifique. Lancée en essaim de voiles ultra-légères poussées par des lasers solaires orbitaux, la sonde « Espérance-I » a transmis en 2039 les premières données atmosphériques depuis la surface de Proxima b. Le flux de télémétrie a été diffusé en direct dans toutes les écoles de la planète, sans aucun drapeau national sur sa coque.",
+      "nuitudiantTakeaway": "Les plus grands sauts de l'Humanité arrivent quand on remplace les drapeaux par une curiosité partagée.",
+      "corruptedHeadline": "[FRAGMENT INSTABLE // 2039] Premier Atterrissage d'une Sonde Inter...",
+      "corruptedBody": "Secteur mémoire dégradé : perte partielle de données sur cet engramme de 2039. Utilisez la stabilisation pour restaurer la lecture complète.",
+      "twinPreset": {
+        "enabled": true,
+        "metric": "Signal Proxima b",
+        "unit": "dB",
+        "baseValue": 91.7
+      },
+      "curatorFallback": {
+        "low": "2039 : 94 pays unis, zéro drapeau sur la coque, et une micro-sonde posée sur Proxima b !",
+        "mid": "Le lien temporel vers 2039 devient instable. Prenez le temps de consulter cette archive avant sa dégradation.",
+        "high": "Signal temporel critique sur la fiche 2039. Activez la stabilisation ou utilisez l’accès terminal curl."
+      },
+      "asciiArt": [
+        "[=== ENGRAM 2039 : PROXIMA B ===]",
+        "       *    .     (o) PROXIMA b",
+        "    .    ===>  SONDE ESPERANCE-I"
+      ]
+    },
+    {
+      "id": "2042-verre-memoriel",
+      "date": "2042-02-11",
+      "year": 2042,
+      "era": "2034–2046",
+      "wingId": "collectifs",
+      "wing": "Collectifs & Hasards Heureux",
+      "category": "Hasard heureux",
+      "exhibitionType": "ephemeral",
+      "corruptionTier": 2,
+      "headline": "Le Verre Mémoriel : Tout le Savoir Humain Sans Électricité",
+      "summary": "Né d'une erreur de calibration laser en laboratoire, un cristal de silice stocke des pétaoctets de culture humaine pendant 10 000 ans.",
+      "body": "En février 2042, une doctorante oublie de couper un faisceau femtoseconde pendant une pause café. En revenant, elle découvre que le quartz a gravé des motifs nanoscopiques lisibles à la simple lumière du soleil. Ce « hasard heureux » a permis de remplacer des milliers de data centers énergivores par des bibliothèques de cristal froides, indestructibles et accessibles à toutes les générations futures.",
+      "nuitudiantTakeaway": "N'ayez jamais peur d'un bug inattendu : les plus belles découvertes commencent souvent par « tiens, c'est bizarre... ».",
+      "corruptedHeadline": "[FRAGMENT INSTABLE // 2042] Le Verre Mémoriel : Tout le Savoir Hum...",
+      "corruptedBody": "Secteur mémoire dégradé : perte partielle de données sur cet engramme de 2042. Utilisez la stabilisation pour restaurer la lecture complète.",
+      "twinPreset": {
+        "enabled": true,
+        "metric": "Intégrité Cristal",
+        "unit": "%",
+        "baseValue": 99.9
+      },
+      "curatorFallback": {
+        "low": "Le célèbre hasard heureux de 2042 ! Une simple erreur laser qui a sauvé la mémoire de l'Humanité sans consommer un seul watt.",
+        "mid": "Le lien temporel vers 2042 devient instable. Prenez le temps de consulter cette archive avant sa dégradation.",
+        "high": "Signal temporel critique sur la fiche 2042. Activez la stabilisation ou utilisez l’accès terminal curl."
+      },
+      "asciiArt": [
+        "[=== ENGRAM 2042 : VERRE MEMORIEL ===]",
+        "     /\\      10 000 ANS DE SAVOIR",
+        "    /  \\     0 WATT CONSOMME",
+        "    \\__/"
+      ]
+    },
+    {
+      "id": "2046-unite-humaine",
+      "date": "2046-12-03",
+      "year": 2046,
+      "era": "2034–2046",
+      "wingId": "horizons",
+      "wing": "Horizons 2034–2046",
+      "category": "Aventure humaine",
+      "exhibitionType": "permanent",
+      "corruptionTier": 1,
+      "headline": "La Charte 2046 : Un Monde, Dix Mille Traditions Vivantes",
+      "summary": "Vingt ans après la 20e Nuit de l'Info, l'Humanité célèbre un pacte de coopération mondiale qui protège chaque langue, culture et écosystème.",
+      "body": "Malgré des crises parfois terribles, l'Humanité de 2046 a trouvé un moyen de vivre et de se développer avec intelligence. La Charte de 2046 consacre le droit universel au savoir libre, à un climat habitable et à la diversité culturelle. Les technologies y sont conçues pour relier les humains plutôt que de les isoler—et les jeunes générations de 2026 y sont cités comme la génération qui a refusé le cynisme.",
+      "nuitudiantTakeaway": "Ce futur n'est pas garanti : il commence ce soir, avec ce que vous choisissez d'inventer et de partager.",
+      "corruptedHeadline": "[FRAGMENT INSTABLE // 2046] La Charte 2046 : Un Monde, Dix Mille T...",
+      "corruptedBody": "Secteur mémoire dégradé : perte partielle de données sur cet engramme de 2046. Utilisez la stabilisation pour restaurer la lecture complète.",
+      "twinPreset": {
+        "enabled": true,
+        "metric": "Indice d'Harmonie 2046",
+        "unit": "%",
+        "baseValue": 94.2
+      },
+      "curatorFallback": {
+        "low": "Nous y voilà : le 3 décembre 2046. Vingt ans exactement après votre Nuit de l'Info. Cet avenir dépend de ce que vous construirez dès demain !",
+        "mid": "Le lien temporel vers 2046 devient instable. Prenez le temps de consulter cette archive avant sa dégradation.",
+        "high": "Signal temporel critique sur la fiche 2046. Activez la stabilisation ou utilisez l’accès terminal curl."
+      },
+      "asciiArt": [
+        "[=== ENGRAM 2046 : UNITE HUMAINE ===]",
+        "   ___   ___  _  _    __   ",
+        "  |__ \\ / _ \\| || |  / /_  ",
+        "     ) | | | | || |_| '_ \\ ",
+        "    / /| |_| |__   _| (_) |",
+        "   |___|\\___/   |_|  \\___/ "
+      ]
+    },
+    {
+      "id": "2044-orchestre-nuages",
+      "date": "2044-07-19",
+      "year": 2044,
+      "era": "2034–2046",
+      "wingId": "insolite",
+      "wing": "Collections Insolites",
+      "category": "Collection insolite",
+      "exhibitionType": "ephemeral",
+      "corruptionTier": 2,
+      "headline": "L'Orchestre des Nuages : La Météo Jouée en Symphonie",
+      "summary": "Un collectif d'artistes-ingénieurs transforme les données barométriques locales en concerts gratuits sur les places publiques.",
+      "body": "Qui a dit que les capteurs météo devaient rester ennuyeux ? En 2044, des musiciens et des data-scientists ont relié des stations météo open-source à des orgues à vent urbains. Chaque changement de pression, chaque brise et chaque rayon de soleil compose une mélodie unique. Des milliers de citadins se retrouvent le soir pour « écouter le ciel ».",
+      "nuitudiantTakeaway": "La créativité et la poésie ont toute leur place dans l'informatique : faites rêver autant que vous résolvez.",
+      "corruptedHeadline": "[FRAGMENT INSTABLE // 2044] L'Orchestre des Nuages : La Météo Joué...",
+      "corruptedBody": "Secteur mémoire dégradé : perte partielle de données sur cet engramme de 2044. Utilisez la stabilisation pour restaurer la lecture complète.",
+      "twinPreset": {
+        "enabled": true,
+        "metric": "Harmonie Barométrique",
+        "unit": "Hz",
+        "baseValue": 432
+      },
+      "curatorFallback": {
+        "low": "Une pépite de la Collection Insolite : écouter la météo comme une symphonie sur les places publiques !",
+        "mid": "Le lien temporel vers 2044 devient instable. Prenez le temps de consulter cette archive avant sa dégradation.",
+        "high": "Signal temporel critique sur la fiche 2044. Activez la stabilisation ou utilisez l’accès terminal curl."
+      },
+      "asciiArt": [
+        "[=== ENGRAM 2044 : ORCHESTRE DES NUAGES ===]",
+        "     .--.     ♪   ♫",
+        "   .(    ).  ♫  ♪   METEO SYMPHONIQUE",
+        "  (___.__)_)"
+      ]
+    }
+  ]
+}
